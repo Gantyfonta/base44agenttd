@@ -1,0 +1,105 @@
+{
+  "tiles": {
+    "ground": {
+      "shape": "square",
+      "color": "#1b2430"
+    },
+    "groundAlt": {
+      "shape": "square",
+      "color": "#1e2937"
+    },
+    "path": {
+      "shape": "square",
+      "color": "#2b3648"
+    },
+    "blocked": {
+      "shape": "square",
+      "color": "#0f1722"
+    },
+    "obstacle": {
+      "shape": "rock",
+      "color": "#3f4b5b",
+      "accent": "#5b6b80"
+    },
+    "start": {
+      "shape": "square",
+      "color": "#3b2f52"
+    },
+    "end": {
+      "shape": "square",
+      "color": "#4a2230"
+    }
+  },
+  "towers": {
+    "arc-coil": {
+      "shape": "hex",
+      "color": "#5eead4",
+      "accent": "#0f766e"
+    },
+    "slag-mortar": {
+      "shape": "square",
+      "color": "#fbbf24",
+      "accent": "#92400e"
+    },
+    "frost-veil": {
+      "shape": "diamond",
+      "color": "#93c5fd",
+      "accent": "#1d4ed8"
+    },
+    "kinetic-pylon": {
+      "shape": "triangle",
+      "color": "#f472b6",
+      "accent": "#9d174d"
+    },
+    "beacon": {
+      "shape": "star",
+      "color": "#a3e635",
+      "accent": "#3f6212"
+    },
+    "rail": {
+      "shape": "arrow",
+      "color": "#c4b5fd",
+      "accent": "#4c1d95"
+    }
+  },
+  "enemies": {
+    "husk": {
+      "shape": "circle",
+      "color": "#94a3b8"
+    },
+    "runner": {
+      "shape": "triangle",
+      "color": "#f87171"
+    },
+    "brute": {
+      "shape": "square",
+      "color": "#f59e0b"
+    },
+    "wisp": {
+      "shape": "diamond",
+      "color": "#67e8f9"
+    },
+    "shard": {
+      "shape": "hex",
+      "color": "#c084fc"
+    },
+    "titan": {
+      "shape": "star",
+      "color": "#ef4444"
+    }
+  },
+  "ui": {
+    "range": {
+      "shape": "ring",
+      "color": "#e2e8f0"
+    },
+    "gold": {
+      "shape": "circle",
+      "color": "#fbbf24"
+    },
+    "life": {
+      "shape": "heart",
+      "color": "#f87171"
+    }
+  }
+}

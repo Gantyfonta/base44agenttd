@@ -1,0 +1,187 @@
+{
+  "economy": {
+    "startingGold": 200,
+    "lives": 20,
+    "sellRefundPercent": 0.7,
+    "waveClearBonusBase": 40,
+    "waveClearBonusPerWave": 8,
+    "interestRate": 0.02,
+    "interestCap": 40
+  },
+  "scaling": {
+    "mode": "exponential",
+    "hpPerWave": 0.155,
+    "speedPerWave": 0.008,
+    "bountyPerWave": 0.012,
+    "armorPerWave": 0.35,
+    "maxSpeedMultiplier": 1.5
+  },
+  "endless": {
+    "cycleLength": 6,
+    "reward": 45
+  },
+  "waves": [
+    {
+      "groups": [
+        {
+          "enemy": "husk",
+          "count": 6,
+          "spacing": 1.1
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "enemy": "husk",
+          "count": 8,
+          "spacing": 0.9
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "enemy": "husk",
+          "count": 6,
+          "spacing": 0.8
+        },
+        {
+          "enemy": "runner",
+          "count": 4,
+          "spacing": 0.6,
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "enemy": "runner",
+          "count": 10,
+          "spacing": 0.5
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "enemy": "husk",
+          "count": 10,
+          "spacing": 0.7
+        },
+        {
+          "enemy": "brute",
+          "count": 1,
+          "spacing": 1,
+          "delay": 2
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "enemy": "wisp",
+          "count": 6,
+          "spacing": 0.8
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "enemy": "brute",
+          "count": 3,
+          "spacing": 2
+        },
+        {
+          "enemy": "husk",
+          "count": 8,
+          "spacing": 0.6,
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "enemy": "shard",
+          "count": 4,
+          "spacing": 1.2
+        },
+        {
+          "enemy": "runner",
+          "count": 8,
+          "spacing": 0.5,
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "enemy": "wisp",
+          "count": 8,
+          "spacing": 0.6
+        },
+        {
+          "enemy": "brute",
+          "count": 2,
+          "spacing": 2,
+          "delay": 2
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "enemy": "shard",
+          "count": 6,
+          "spacing": 1
+        },
+        {
+          "enemy": "husk",
+          "count": 12,
+          "spacing": 0.5,
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "enemy": "titan",
+          "count": 1,
+          "spacing": 1
+        },
+        {
+          "enemy": "brute",
+          "count": 4,
+          "spacing": 1.5,
+          "delay": 2
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "enemy": "titan",
+          "count": 1,
+          "spacing": 2
+        },
+        {
+          "enemy": "shard",
+          "count": 4,
+          "spacing": 0.8,
+          "delay": 2
+        },
+        {
+          "enemy": "wisp",
+          "count": 5,
+          "spacing": 0.7,
+          "delay": 1
+        }
+      ]
+    }
+  ]
+}

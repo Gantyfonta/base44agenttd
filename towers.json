@@ -1,0 +1,511 @@
+{
+  "towers": [
+    {
+      "id": "arc-coil",
+      "name": "Arc Coil",
+      "description": "Fast single-target energy bolts. Cheap opening tower.",
+      "cost": 90,
+      "category": "damage",
+      "targeting": {
+        "priority": "first",
+        "canHitFlying": true,
+        "damageType": "energy"
+      },
+      "stats": {
+        "damage": 20,
+        "range": 150,
+        "attackSpeed": 1.2,
+        "projectileSpeed": 520
+      },
+      "effects": [],
+      "nodes": [
+        {
+          "id": "overcharge",
+          "name": "Overcharge",
+          "description": "Raw throughput: more damage, faster bolts.",
+          "cost": 90,
+          "requires": [],
+          "stats": {
+            "damage": 10,
+            "attackSpeed": 0.25
+          }
+        },
+        {
+          "id": "arc-chain",
+          "name": "Chain Arc",
+          "description": "Bolts jump to nearby enemies.",
+          "cost": 130,
+          "requires": [],
+          "effects": [
+            {
+              "kind": "chain",
+              "jumps": 2,
+              "falloff": 0.6,
+              "range": 92
+            }
+          ]
+        },
+        {
+          "id": "storm-core",
+          "name": "Storm Core",
+          "description": "Overcharge mastered: heavy burst damage.",
+          "cost": 180,
+          "requires": [
+            "overcharge"
+          ],
+          "stats": {
+            "damage": 18,
+            "attackSpeed": 0.3
+          }
+        },
+        {
+          "id": "fork",
+          "name": "Fork",
+          "description": "Chain Arc mastered: longer jumps, softer falloff.",
+          "cost": 200,
+          "requires": [
+            "arc-chain"
+          ],
+          "effects": [
+            {
+              "kind": "chain",
+              "jumps": 4,
+              "falloff": 0.75,
+              "range": 110
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "slag-mortar",
+      "name": "Slag Mortar",
+      "description": "Lobs splash shells. Ground targets only.",
+      "cost": 150,
+      "category": "splash",
+      "targeting": {
+        "priority": "strong",
+        "canHitFlying": false,
+        "damageType": "physical"
+      },
+      "stats": {
+        "damage": 26,
+        "range": 180,
+        "attackSpeed": 0.55,
+        "projectileSpeed": 320
+      },
+      "effects": [
+        {
+          "kind": "aoe",
+          "radius": 56,
+          "damageScale": 0.55
+        }
+      ],
+      "nodes": [
+        {
+          "id": "wide-shell",
+          "name": "Wide Shell",
+          "description": "Bigger blast radius.",
+          "cost": 80,
+          "requires": [],
+          "effects": [
+            {
+              "kind": "aoe",
+              "radius": 80,
+              "damageScale": 0.6
+            }
+          ]
+        },
+        {
+          "id": "incendiary",
+          "name": "Incendiary",
+          "description": "Shells leave a burning pool.",
+          "cost": 110,
+          "requires": [],
+          "effects": [
+            {
+              "kind": "dot",
+              "dps": 6,
+              "duration": 3,
+              "maxStacks": 3
+            }
+          ]
+        },
+        {
+          "id": "heavy-payload",
+          "name": "Heavy Payload",
+          "description": "Huge blast, heavier shell.",
+          "cost": 150,
+          "requires": [
+            "wide-shell"
+          ],
+          "stats": {
+            "damage": 14
+          },
+          "effects": [
+            {
+              "kind": "aoe",
+              "radius": 100,
+              "damageScale": 0.7
+            }
+          ]
+        },
+        {
+          "id": "cluster",
+          "name": "Cluster Burn",
+          "description": "Stacking burn that spreads in the blast.",
+          "cost": 170,
+          "requires": [
+            "incendiary"
+          ],
+          "effects": [
+            {
+              "kind": "dot",
+              "dps": 12,
+              "duration": 4,
+              "maxStacks": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frost-veil",
+      "name": "Frost Veil",
+      "description": "Beam that chills enemies, slowing them. Low damage.",
+      "cost": 120,
+      "category": "support",
+      "targeting": {
+        "priority": "first",
+        "canHitFlying": true,
+        "damageType": "energy"
+      },
+      "stats": {
+        "damage": 7,
+        "range": 150,
+        "attackSpeed": 0.9,
+        "projectileSpeed": 0
+      },
+      "effects": [
+        {
+          "kind": "slow",
+          "percent": 0.3,
+          "duration": 1.5
+        }
+      ],
+      "nodes": [
+        {
+          "id": "deep-freeze",
+          "name": "Deep Freeze",
+          "description": "Stronger, longer chill.",
+          "cost": 90,
+          "requires": [],
+          "effects": [
+            {
+              "kind": "slow",
+              "percent": 0.45,
+              "duration": 2
+            }
+          ]
+        },
+        {
+          "id": "shiver",
+          "name": "Shiver",
+          "description": "Chance to freeze enemies in place.",
+          "cost": 100,
+          "requires": [],
+          "effects": [
+            {
+              "kind": "stun",
+              "chance": 0.18,
+              "duration": 0.7
+            }
+          ]
+        },
+        {
+          "id": "permafrost",
+          "name": "Permafrost",
+          "description": "Deep Freeze mastered: near-total slow.",
+          "cost": 160,
+          "requires": [
+            "deep-freeze"
+          ],
+          "effects": [
+            {
+              "kind": "slow",
+              "percent": 0.6,
+              "duration": 2.5
+            }
+          ]
+        },
+        {
+          "id": "glacial",
+          "name": "Glacial Lock",
+          "description": "Shiver mastered: frequent longer freezes.",
+          "cost": 170,
+          "requires": [
+            "shiver"
+          ],
+          "effects": [
+            {
+              "kind": "stun",
+              "chance": 0.3,
+              "duration": 1.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kinetic-pylon",
+      "name": "Kinetic Pylon",
+      "description": "Pushes enemies backwards along the path. Ground only.",
+      "cost": 130,
+      "category": "support",
+      "targeting": {
+        "priority": "last",
+        "canHitFlying": false,
+        "damageType": "physical"
+      },
+      "stats": {
+        "damage": 8,
+        "range": 124,
+        "attackSpeed": 0.7,
+        "projectileSpeed": 380
+      },
+      "effects": [
+        {
+          "kind": "knockback",
+          "chance": 0.5,
+          "distance": 26
+        }
+      ],
+      "nodes": [
+        {
+          "id": "heavy-piston",
+          "name": "Heavy Piston",
+          "description": "Stronger, more reliable push.",
+          "cost": 100,
+          "requires": [],
+          "effects": [
+            {
+              "kind": "knockback",
+              "chance": 0.8,
+              "distance": 40
+            }
+          ]
+        },
+        {
+          "id": "shockwave",
+          "name": "Shockwave",
+          "description": "Impact can stun.",
+          "cost": 110,
+          "requires": [],
+          "effects": [
+            {
+              "kind": "stun",
+              "chance": 0.2,
+              "duration": 0.5
+            }
+          ]
+        },
+        {
+          "id": "ram",
+          "name": "Ram Head",
+          "description": "Heavy Piston mastered: always knocks back hard.",
+          "cost": 170,
+          "requires": [
+            "heavy-piston"
+          ],
+          "stats": {
+            "damage": 12
+          },
+          "effects": [
+            {
+              "kind": "knockback",
+              "chance": 1,
+              "distance": 60
+            }
+          ]
+        },
+        {
+          "id": "quake",
+          "name": "Quake",
+          "description": "Shockwave mastered: small blast that stuns.",
+          "cost": 180,
+          "requires": [
+            "shockwave"
+          ],
+          "effects": [
+            {
+              "kind": "aoe",
+              "radius": 62,
+              "damageScale": 0.4
+            },
+            {
+              "kind": "stun",
+              "chance": 0.35,
+              "duration": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beacon",
+      "name": "Beacon",
+      "description": "Does not attack. Buffs neighbouring towers.",
+      "cost": 100,
+      "category": "aura",
+      "targeting": {
+        "priority": "first",
+        "canHitFlying": false,
+        "damageType": "true"
+      },
+      "stats": {
+        "damage": 0,
+        "range": 0,
+        "attackSpeed": 0,
+        "projectileSpeed": 0
+      },
+      "effects": [
+        {
+          "kind": "buff",
+          "range": 120,
+          "damageBonus": 0.15,
+          "speedBonus": 0.1
+        }
+      ],
+      "nodes": [
+        {
+          "id": "war-horn",
+          "name": "War Horn",
+          "description": "Much stronger damage aura, wider reach.",
+          "cost": 110,
+          "requires": [],
+          "effects": [
+            {
+              "kind": "buff",
+              "range": 150,
+              "damageBonus": 0.3,
+              "speedBonus": 0.1
+            }
+          ]
+        },
+        {
+          "id": "tempo",
+          "name": "Tempo",
+          "description": "Faster firing for neighbours.",
+          "cost": 110,
+          "requires": [],
+          "effects": [
+            {
+              "kind": "buff",
+              "range": 130,
+              "damageBonus": 0.15,
+              "speedBonus": 0.3
+            }
+          ]
+        },
+        {
+          "id": "fortress",
+          "name": "Fortress",
+          "description": "War Horn mastered: best damage aura in the game.",
+          "cost": 180,
+          "requires": [
+            "war-horn"
+          ],
+          "effects": [
+            {
+              "kind": "buff",
+              "range": 180,
+              "damageBonus": 0.45,
+              "speedBonus": 0.15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rail",
+      "name": "Siege Rail",
+      "description": "Slow, long-range slug that punches through a line of enemies.",
+      "cost": 190,
+      "category": "damage",
+      "targeting": {
+        "priority": "strong",
+        "canHitFlying": true,
+        "damageType": "energy"
+      },
+      "stats": {
+        "damage": 45,
+        "range": 300,
+        "attackSpeed": 0.35,
+        "projectileSpeed": 900
+      },
+      "effects": [
+        {
+          "kind": "pierce",
+          "count": 2
+        }
+      ],
+      "nodes": [
+        {
+          "id": "longshot",
+          "name": "Longshot",
+          "description": "More reach and punch.",
+          "cost": 140,
+          "requires": [],
+          "stats": {
+            "damage": 20,
+            "range": 80
+          }
+        },
+        {
+          "id": "penetrating",
+          "name": "Penetrating Rounds",
+          "description": "Slugs pass through more enemies.",
+          "cost": 150,
+          "requires": [],
+          "effects": [
+            {
+              "kind": "pierce",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "id": "siege",
+          "name": "Siege Charge",
+          "description": "Longshot mastered: enormous single hits.",
+          "cost": 220,
+          "requires": [
+            "longshot"
+          ],
+          "stats": {
+            "damage": 40,
+            "attackSpeed": 0.1
+          }
+        },
+        {
+          "id": "lance",
+          "name": "Lance",
+          "description": "Penetrating mastered: drills through a whole lane.",
+          "cost": 230,
+          "requires": [
+            "penetrating"
+          ],
+          "stats": {
+            "damage": 15
+          },
+          "effects": [
+            {
+              "kind": "pierce",
+              "count": 7
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

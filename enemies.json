@@ -1,0 +1,81 @@
+{
+  "enemies": [
+    {
+      "id": "husk",
+      "name": "Husk",
+      "hp": 40,
+      "speed": 38,
+      "bounty": 10,
+      "armor": 0,
+      "flying": false,
+      "shape": "circle",
+      "scale": 1
+    },
+    {
+      "id": "runner",
+      "name": "Runner",
+      "hp": 28,
+      "speed": 82,
+      "bounty": 8,
+      "armor": 0,
+      "flying": false,
+      "shape": "triangle",
+      "scale": 0.85
+    },
+    {
+      "id": "brute",
+      "name": "Brute",
+      "hp": 190,
+      "speed": 30,
+      "bounty": 22,
+      "armor": 3,
+      "flying": false,
+      "shape": "square",
+      "scale": 1.25,
+      "resistances": {
+        "knockback": 0.3
+      }
+    },
+    {
+      "id": "wisp",
+      "name": "Wisp",
+      "hp": 60,
+      "speed": 66,
+      "bounty": 13,
+      "armor": 0,
+      "flying": true,
+      "shape": "diamond",
+      "scale": 0.9
+    },
+    {
+      "id": "shard",
+      "name": "Shard",
+      "hp": 130,
+      "speed": 44,
+      "bounty": 16,
+      "armor": 6,
+      "flying": false,
+      "shape": "hex",
+      "scale": 1.05,
+      "resistances": {
+        "slow": 0.4
+      }
+    },
+    {
+      "id": "titan",
+      "name": "Titan",
+      "hp": 650,
+      "speed": 24,
+      "bounty": 85,
+      "armor": 10,
+      "flying": false,
+      "shape": "star",
+      "scale": 1.6,
+      "resistances": {
+        "slow": 0.25,
+        "stun": 0.6,
+        "knockback": 0.6
+      }
+    }
+  ]
+}
